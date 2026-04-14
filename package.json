@@ -1,0 +1,25 @@
+{
+  "name": "system-info-app",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.systeminfo.app",
+    "productName": "System Info App",
+    "win": {
+      "target": ["nsis", "msi", "appx"]
+    },
+    "files": [
+      "**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "cpp/systeminfo.exe",
+        "to": "systeminfo.exe"
+      }
+    ]
+  }
+}

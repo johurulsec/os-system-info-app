@@ -1,0 +1,17 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.systeminfo.app
+productName: System Info App
+win:
+  target:
+    - nsis
+    - msi
+    - appx
+files:
+  - filter:
+      - '**/*'
+extraResources:
+  - from: cpp/systeminfo.exe
+    to: systeminfo.exe
+electronVersion: 28.3.3
